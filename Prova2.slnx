@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Prova2.API/Prova2.API.csproj" />
+  <Project Path="Prova2.Desktop/Prova2.Desktop.csproj" />
+  <Project Path="Prova2.Web/Prova2.Web.csproj" />
+</Solution>
